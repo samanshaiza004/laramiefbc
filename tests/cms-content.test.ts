@@ -38,12 +38,15 @@ describe("CMS source boundary", () => {
       "Jackie Carter",
       "Phyllis Dunbar",
       "Maggie Harrop",
-      "Dough Carr",
-      "Yeseun",
+      "Doug Carr",
+      "Yeseul Mun",
       "Jane Langdon",
-      "Lori Gonzalez",
+      "Lori Gonzales",
       "Carol Carr",
-      "John Stoll",
+      "John Stolz",
+      "Don Hines",
+      "Daniel Sanchez",
+      "Kathie Wagstaff",
     ]));
     expect(content.people.find((person) => person.name === "Morley Langdon")?.photoKey).toBe("morleyAndJane");
     expect(content.people.find((person) => person.name === "Phyllis Dunbar")?.photoKey).toBe("phyllisDunbar");

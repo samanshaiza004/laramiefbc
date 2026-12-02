@@ -333,10 +333,13 @@ export const localContent: CmsContent = {
   ],
   ministries: [],
   people: [
+    { id: "local-don-hines", name: "Don Hines", role: "Technician", committeeMemberships: [] },
+    { id: "local-daniel-sanchez", name: "Daniel Sanchez", role: "Janitor", committeeMemberships: [] },
+    { id: "local-kathie-wagstaff", name: "Kathie Wagstaff", role: "Vice Moderator", committeeMemberships: ["Ministry Council"] },
     {
       id: "local-lummi-kaping",
       name: "Lummi Kaping",
-      role: "Senior pastor",
+      role: "Pastor",
       committeeMemberships: ["Ministry Council", "Strategic Planning Committee"],
     },
     {
@@ -364,19 +367,19 @@ export const localContent: CmsContent = {
     {
       id: "local-maggie-harrop",
       name: "Maggie Harrop",
-      role: "Church clerk / secretary for Ministry Council",
+      role: "Secretary-in-charge",
       committeeMemberships: ["Ministry Council"],
     },
     {
       id: "local-dough-carr",
-      name: "Dough Carr",
+      name: "Doug Carr",
       role: "Bookkeeper",
       committeeMemberships: ["Ministry Council"],
     },
     {
       id: "local-yeseun",
-      name: "Yeseun",
-      role: "Music / pianist",
+      name: "Yeseul Mun",
+      role: "Pianist",
       committeeMemberships: [],
     },
     {
@@ -388,7 +391,7 @@ export const localContent: CmsContent = {
     },
     {
       id: "local-lori-gonzalez",
-      name: "Lori Gonzalez",
+      name: "Lori Gonzales",
       role: "Ministry Council member",
       committeeMemberships: ["Ministry Council"],
     },
@@ -400,7 +403,7 @@ export const localContent: CmsContent = {
     },
     {
       id: "local-john-stoll",
-      name: "John Stoll",
+      name: "John Stolz",
       role: "Strategic Planning Committee member",
       committeeMemberships: ["Strategic Planning Committee"],
     },

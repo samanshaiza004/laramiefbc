@@ -13,24 +13,16 @@ const { visitPage, settings } = Astro.props;
 const practicalDetails = [
   {
     heading: "Parking",
-    copy: "For current parking guidance, please call or email the church before your visit.",
+    copy: "There’s plenty of space.",
   },
   {
     heading: "Entrances and accessibility",
-    copy: "The accessible entrance is between the sanctuary and the fellowship hall, a short walk from the parking lot on E Canby St. Call or email if you have questions about getting in.",
+    copy: "Entrances are on the north and east sides of the building. The accessible entrance marked on the map is between the sanctuary and the fellowship hall, a short walk from the parking lot on E Canby St.",
     map: true,
   },
   {
-    heading: "Children and nursery",
-    copy: "Call or email ahead of Sunday to ask about children’s ministry and nursery availability.",
-  },
-  {
-    heading: "What to expect",
-    copy: "For details about worship, service length, dress, or baptism, please contact the church before your visit.",
-  },
-  {
-    heading: "Communion",
-    copy: "Communion is observed on the first Sunday of each month.",
+    heading: "Open Communion",
+    copy: visitPage.communionNote,
   },
 ] as const;
 ---
@@ -41,8 +33,8 @@ const practicalDetails = [
       <h1 class="display-heading">{visitPage.title}</h1>
       <p class="m3-hero-lead">Start with the Sunday schedule, then come as you are. If you have a practical question, call or email before you arrive.</p>
     </div>
-    <figure class="m3-hero-photo">
-      <CmsImage source={churchPhotos.entrance.source} alt={churchPhotos.entrance.alt} sizes="(max-width: 699px) 100vw, 50vw" class="m3-photo-image" />
+    <figure class="m3-hero-photo photo-portrait">
+      <CmsImage source={churchPhotos.openArms.source} alt={churchPhotos.openArms.alt} sizes="(max-width: 699px) 100vw, 26rem" class="m3-photo-image" />
     </figure>
   </div>
 </header>
@@ -95,7 +87,6 @@ const practicalDetails = [
           </p>
         </article>
       ))}
-      <p class="visit-communion-note"><strong>Communion:</strong> {visitPage.communionNote}</p>
     </div>
   </div>
 </section>
@@ -127,8 +118,8 @@ const practicalDetails = [
 
 <section class="visit-welcome section" aria-labelledby="visit-welcome-heading">
   <div class="site-container visit-welcome-grid">
-    <figure class="visit-welcome-photo photo-portrait">
-      <CmsImage source={churchPhotos.openArms.source} alt={churchPhotos.openArms.alt} sizes="(max-width: 699px) 100vw, 26rem" class="m3-photo-image" />
+    <figure class="visit-welcome-photo">
+      <CmsImage source={churchPhotos.entrance.source} alt={churchPhotos.entrance.alt} sizes="(max-width: 699px) 100vw, 50vw" class="m3-photo-image" />
     </figure>
     <div>
       <h2 class="section-heading" id="visit-welcome-heading">You can ask before you arrive</h2>

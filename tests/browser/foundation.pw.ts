@@ -60,7 +60,7 @@ test.describe("M2 homepage", () => {
   test("uses the supplied church photography with meaningful alternatives", async ({ page }) => {
     await page.goto("/");
     const images = page.locator("main img");
-    await expect(images).toHaveCount(13);
+    await expect(images).toHaveCount(11);
     const altText = await images.evaluateAll((elements) => elements.map((element) => element.getAttribute("alt")));
     expect(altText.every((alt) => Boolean(alt?.trim()))).toBe(true);
   });
@@ -163,22 +163,35 @@ test.describe("M4 dynamic content pages", () => {
     await expect(page.getByText("Sunday · 12:00–12:30 p.m.", { exact: false })).toBeVisible();
     await expect(page.getByText("Women’s Bible Study", { exact: true })).toBeVisible();
     await expect(page.getByText("Men’s Group", { exact: true })).toBeVisible();
-    await expect(page.getByText("Communion is observed on the first Sunday of each month.", { exact: true })).toBeVisible();
+    await expect(page.locator(".visit-hero").getByRole("img", { name: /stained-glass window/i })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Open Communion" })).toBeVisible();
+    await expect(page.getByText("There’s plenty of space.")).toBeVisible();
+    await expect(page.getByText(/Entrances are on the north and east sides/)).toBeVisible();
+    await expect(page.getByRole("img", { name: /Aerial map of the church grounds/ })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "Children and nursery" })).toHaveCount(0);
+    await expect(page.getByRole("heading", { name: "What to expect" })).toHaveCount(0);
   });
 
-  test("shows the supplied leadership roster, committees, and portraits", async ({ page }) => {
+  test("shows the pastor first, ordered staff, and both updated committees without old portraits", async ({ page }) => {
     await page.goto("/leadership");
-    await expect(page.getByRole("heading", { name: "Lummi Kaping", level: 3 })).toBeVisible();
-    await expect(page.getByText("Senior pastor", { exact: true })).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Ministry Council", level: 3 })).toBeVisible();
-    await expect(page.getByText("Jackie Carter", { exact: true }).last()).toBeVisible();
-    await expect(page.getByRole("heading", { name: "Strategic Planning Committee", level: 3 })).toBeVisible();
-    const portraitAlts = await page.locator("main img").evaluateAll((elements) => elements.map((element) => element.getAttribute("alt")));
-    expect(portraitAlts).toEqual(expect.arrayContaining([
-      "Morley Langdon and his wife Jane Langdon standing together in front of a quilt at First Baptist Church.",
-      "Phyllis Dunbar wearing a Faith T-shirt inside First Baptist Church’s brick fellowship room.",
-      "Jackie Carter wearing glasses and smiling inside First Baptist Church’s brick fellowship room.",
-    ]));
+    const main = page.locator("main");
+    await expect(main.getByRole("heading", { level: 2 }).first()).toHaveText("Pastor Lummi Kaping");
+    await expect(main.locator(".m4-person h3")).toHaveText([
+      "Maggie Harrop", "Don Hines", "Yeseul Mun", "Daniel Sanchez", "Morley Langdon",
+      "Kathie Wagstaff", "Phyllis Dunbar", "Jackie Carter", "Doug Carr", "Jane Langdon",
+    ]);
+    await expect(main.locator(".m4-committee-row h3")).toHaveText(["Ministry Council", "Strategic Planning Committee"]);
+    await expect(main.locator(".m4-committee-row").first()).toContainText("Kathie Wagstaff");
+    await expect(main.locator(".m4-committee-row").first()).toContainText("Lori Gonzales");
+    await expect(main.locator(".m4-committee-row").last()).toContainText("John Stolz");
+    await expect(main.locator("img")).toHaveCount(0);
+  });
+
+  test("removes both requested homepage photos and links to the activity list from About", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.locator(".home-media-section img, .home-welcome img")).toHaveCount(0);
+    await page.goto("/about");
+    await expect(page.locator("main").getByRole("link", { name: "Explore missions and ministries" })).toHaveAttribute("href", "/missions-and-ministries");
   });
 
   test("makes the supplied contact details directly usable", async ({ page }) => {

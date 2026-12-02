@@ -4,7 +4,6 @@ import churchExteriorEntrance from "../assets/church/church-exterior-entrance.jp
 import churchExteriorPanorama from "../assets/church/church-exterior-panorama.jpg";
 import churchExteriorSign from "../assets/church/church-exterior-sign.jpg";
 import commissioning from "../assets/church/commissioning.jpg";
-import communityGathering from "../assets/church/community-gathering.jpg";
 import fellowshipHall from "../assets/church/fellowship-hall.jpg";
 import fellowshipTable from "../assets/church/fellowship-table.jpg";
 import churchFamilyOutdoors from "../assets/church/church-family-outdoors.jpg";
@@ -49,11 +48,6 @@ export const churchPhotos = {
     stainedGlassOpenArms,
     "Stained glass",
     "A stained-glass window of Jesus with his arms open in welcome, framed by painted columns beneath a red flower.",
-  ),
-  welcome: photo(
-    communityGathering,
-    "At the table",
-    "People from First Baptist Church gathered around a decorated table for a shared meal and conversation.",
   ),
   history: photo(
     churchFamilyOutdoors,

@@ -67,25 +67,22 @@ const worshipService = settings.services.find((service) => service.label.toLower
         <span>{settings.address.street}</span>
         <span>{settings.address.locality}, {settings.address.region} {settings.address.postalCode}</span>
         <a class="text-link" href={settings.directionsUrl}>Get directions <span aria-hidden="true">↗</span></a>
+        <div class="home-service-office">
+          <span class="home-service-address-label">Church office</span>
+          {settings.phoneHref ? <a class="text-link" href={`tel:${settings.phoneHref}`}>{settings.phoneDisplay}</a> : <span>{settings.phoneDisplay}</span>}
+          {!settings.email.endsWith(".invalid") ? <a class="text-link" href={`mailto:${settings.email}`}>{settings.email}</a> : <span>{settings.email}</span>}
+        </div>
       </address>
     </div>
   </section>
 
   <section class="section home-welcome" aria-labelledby="welcome-heading">
-    <div class="site-container home-welcome-grid">
+    <div class="site-container">
       <div class="home-welcome-copy">
         <h2 class="section-heading" id="welcome-heading">You don’t have to know the words before you walk in</h2>
         <p class="home-lead">If you are looking for a church in Laramie, start with a question, a Sunday, or a conversation. We want your first visit to feel clear and human.</p>
         <a class="text-link home-arrow-link" href="/visit">Plan your visit <span aria-hidden="true">↗</span></a>
       </div>
-      <figure class="home-photo home-welcome-photo">
-        <CmsImage
-          source={churchPhotos.welcome.source}
-          alt={churchPhotos.welcome.alt}
-          sizes="(max-width: 699px) 100vw, 50vw"
-          class="home-photo-image"
-        />
-      </figure>
     </div>
   </section>
 
@@ -115,15 +112,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   </section>
 
   <section class="home-media-section section" aria-labelledby="media-heading">
-    <div class="site-container home-media-grid">
-      <div class="home-media-art home-photo">
-        <CmsImage
-          source={churchPhotos.history.source}
-          alt={churchPhotos.history.alt}
-          sizes="(max-width: 699px) 100vw, 50vw"
-          class="home-photo-image"
-        />
-      </div>
+    <div class="site-container">
       <div class="home-media-copy">
         <h2 class="section-heading" id="media-heading">Laramie has been part of our story from the beginning</h2>
         <p class="home-lead">{aboutPage.history[0].paragraphs[0]}</p>
