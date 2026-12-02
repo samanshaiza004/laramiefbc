@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "ASTRO_DEV_BACKGROUND=0 SITE_URL=http://127.0.0.1:4321 CMS_SOURCE=local SANITY_PROJECT_ID=local-development SANITY_DATASET=production bunx astro dev --host 127.0.0.1 --port 4321"],
+      "port": 4321
+    }
+  ]
+}

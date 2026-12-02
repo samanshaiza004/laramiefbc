@@ -13,6 +13,9 @@
     "test": "bun test tests/cms-content.test.ts tests/site-url.test.ts tests/contact.test.ts",
     "test:browser": "playwright test",
     "test:browser:headed": "playwright test --headed",
+    "design:lint": "bun scripts/design-lint.ts",
+    "design:screens": "playwright test --config playwright.design.config.ts",
+    "design:check": "bun scripts/design-check.ts",
     "studio:dev": "bun run --cwd studio dev",
     "studio:build": "bun run --cwd studio build",
     "studio:deploy": "bun run --cwd studio deploy"

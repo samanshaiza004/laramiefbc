@@ -13,12 +13,11 @@ const { aboutPage } = Astro.props;
 <header class="about-hero section">
   <div class="site-container about-hero-grid">
     <div>
-      <p class="eyebrow">About us</p>
       <h1 class="display-heading">{aboutPage.title}</h1>
       <p class="mission-callout">{aboutPage.mission}</p>
     </div>
-    <figure class="about-hero-photo">
-      <CmsImage source={churchPhotos.gallery[0].source} alt={churchPhotos.gallery[0].alt} sizes="(max-width: 699px) 100vw, 42vw" class="m3-photo-image" />
+    <figure class="about-hero-photo photo-portrait">
+      <CmsImage source={churchPhotos.altar.source} alt={churchPhotos.altar.alt} sizes="(max-width: 699px) 100vw, 26rem" class="m3-photo-image" />
     </figure>
   </div>
 </header>
@@ -26,7 +25,6 @@ const { aboutPage } = Astro.props;
 <div class="about-content section">
   <section class="site-container" aria-labelledby="history-heading">
     <div class="about-section-header">
-      <p class="eyebrow">Our history</p>
       <h2 class="section-heading" id="history-heading">Over 155 years of faithful service</h2>
     </div>
     <div class="about-copy mt-12">
@@ -41,8 +39,7 @@ const { aboutPage } = Astro.props;
 
   <section class="site-container" aria-labelledby="beliefs-heading">
     <div class="about-section-header">
-      <p class="eyebrow">What we believe</p>
-      <h2 class="section-heading" id="beliefs-heading">Biblical faith, lived together.</h2>
+      <h2 class="section-heading" id="beliefs-heading">Biblical faith, lived together</h2>
     </div>
     <div class="about-copy mt-12">
       {aboutPage.beliefs.map((section) => (
@@ -56,8 +53,7 @@ const { aboutPage } = Astro.props;
 
   <section class="site-container" aria-labelledby="values-heading">
     <div class="about-section-header">
-      <p class="eyebrow">Our values</p>
-      <h2 class="section-heading" id="values-heading">Simple convictions for everyday life.</h2>
+      <h2 class="section-heading" id="values-heading">Simple convictions for everyday life</h2>
     </div>
     <div class="values-list mt-12">
       {aboutPage.values.map((value) => (
@@ -73,13 +69,12 @@ const { aboutPage } = Astro.props;
 
   <section class="site-container denominational-section" aria-labelledby="denomination-heading">
     <div class="about-section-header">
-      <p class="eyebrow">American Baptist Churches USA</p>
       <h2 class="section-heading" id="denomination-heading">{aboutPage.denominationalAffiliation.heading}</h2>
     </div>
     <div class="denominational-intro mt-12">
       <p class="denominational-membership">{aboutPage.denominationalAffiliation.churchMembership}</p>
       <p>{aboutPage.denominationalAffiliation.introduction} <a href={aboutPage.denominationalAffiliation.sourceUrl}>Read the source at American Baptist Churches USA.</a></p>
-      <h3>10 Facts About American Baptists</h3>
+      <h3>10 facts about American Baptists</h3>
       {aboutPage.denominationalAffiliation.traditionParagraphs.map((paragraph) => <p>{paragraph}</p>)}
       <p>{aboutPage.denominationalAffiliation.factsIntroduction}</p>
     </div>

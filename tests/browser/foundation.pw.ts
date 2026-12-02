@@ -153,7 +153,7 @@ test.describe("M4 dynamic content pages", () => {
   test("links the local sermon fixture to a server-rendered detail page", async ({ page }) => {
     await page.goto("/sermons");
     await page.getByRole("link", { name: "Sermon details" }).click();
-    await expect(page.getByRole("heading", { name: "[SYNTHETIC FIXTURE] Sermon preview", level: 1 })).toBeVisible();
+    await expect(page.getByRole("heading", { name: "[Synthetic fixture] Sermon preview", level: 1 })).toBeVisible();
   });
 
   test("shows the supplied schedule, gatherings, and communion practice", async ({ page }) => {
@@ -169,7 +169,7 @@ test.describe("M4 dynamic content pages", () => {
   test("shows the supplied leadership roster, committees, and portraits", async ({ page }) => {
     await page.goto("/leadership");
     await expect(page.getByRole("heading", { name: "Lummi Kaping", level: 3 })).toBeVisible();
-    await expect(page.getByText("Senior Pastor", { exact: true })).toBeVisible();
+    await expect(page.getByText("Senior pastor", { exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Ministry Council", level: 3 })).toBeVisible();
     await expect(page.getByText("Jackie Carter", { exact: true }).last()).toBeVisible();
     await expect(page.getByRole("heading", { name: "Strategic Planning Committee", level: 3 })).toBeVisible();
@@ -214,8 +214,8 @@ test.describe("M3 newcomer pages", () => {
       ["/visit", "Plan Your Visit"],
       ["/about", "About First Baptist Church"],
       ["/missions-and-ministries", "Loving our Neighbors through Mission and Ministries"],
-      ["/connect", "Find your way in."],
-      ["/contact", "We’d be glad to hear from you."],
+      ["/connect", "Find your way in"],
+      ["/contact", "We’d be glad to hear from you"],
     ] as const;
 
     for (const [route, heading] of routes) {

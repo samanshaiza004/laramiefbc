@@ -12,8 +12,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-hero">
     <div class="site-container home-hero-stage">
       <div class="home-hero-heading">
-        <p class="home-hero-location">First Baptist Church · Laramie, Wyoming</p>
-        <h1 class="home-hero-title"><span>First Baptist</span><span>Church</span></h1>
+        <h1 class="home-hero-title"><span>First Baptist Church</span><span>of Laramie</span></h1>
       </div>
       <figure class="home-photo home-hero-photo">
         <CmsImage
@@ -28,8 +27,8 @@ const worshipService = settings.services.find((service) => service.label.toLower
       <div class="home-hero-claim">
         <p>{aboutPage.mission}</p>
         <div class="home-hero-actions">
-          <a class="button button-on-dark" href="/visit">Plan Your Visit</a>
-          <a class="button button-secondary" href="/sermons">Explore Sermons</a>
+          <a class="button button-on-dark" href="/visit">Plan your visit</a>
+          <a class="button button-secondary" href="/sermons">Explore sermons</a>
         </div>
       </div>
     </div>
@@ -38,8 +37,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-service-band" aria-labelledby="service-heading">
     <div class="site-container home-service-grid">
       <div class="home-service-intro">
-        <p class="eyebrow" id="service-heading">At First Baptist</p>
-        <h2>Sundays</h2>
+        <h2 id="service-heading">Sundays at First Baptist</h2>
         <p>Come for worship, conversation, and a community learning to follow Jesus together.</p>
       </div>
       <div class="home-service-times">
@@ -76,8 +74,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="section home-welcome" aria-labelledby="welcome-heading">
     <div class="site-container home-welcome-grid">
       <div class="home-welcome-copy">
-        <p class="eyebrow">New here?</p>
-        <h2 class="section-heading" id="welcome-heading">You don’t have to know the words before you walk in.</h2>
+        <h2 class="section-heading" id="welcome-heading">You don’t have to know the words before you walk in</h2>
         <p class="home-lead">If you are looking for a church in Laramie, start with a question, a Sunday, or a conversation. We want your first visit to feel clear and human.</p>
         <a class="text-link home-arrow-link" href="/visit">Plan your visit <span aria-hidden="true">↗</span></a>
       </div>
@@ -95,8 +92,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-pathways section" aria-labelledby="pathways-heading">
     <div class="site-container">
       <div class="home-section-intro">
-        <p class="eyebrow">Take a next step</p>
-        <h2 class="section-heading" id="pathways-heading">Find your way in.</h2>
+        <h2 class="section-heading" id="pathways-heading">Find your way in</h2>
       </div>
       <div class="pathway-list">
         <a class="pathway-row" href="/about">
@@ -129,8 +125,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
         />
       </div>
       <div class="home-media-copy">
-        <p class="eyebrow">A local church with a long memory</p>
-        <h2 class="section-heading" id="media-heading">Laramie has been part of our story from the beginning.</h2>
+        <h2 class="section-heading" id="media-heading">Laramie has been part of our story from the beginning</h2>
         <p class="home-lead">{aboutPage.history[0].paragraphs[0]}</p>
         <a class="text-link home-arrow-link" href="/about">Read our story <span aria-hidden="true">↗</span></a>
       </div>
@@ -140,8 +135,7 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-gallery section" aria-labelledby="gallery-heading">
     <div class="site-container">
       <div class="home-gallery-intro">
-        <p class="eyebrow">Around First Baptist</p>
-        <h2 class="section-heading" id="gallery-heading">A church is made of people, places, and ordinary days.</h2>
+        <h2 class="section-heading" id="gallery-heading">A church is made of people, places, and ordinary days</h2>
         <p class="home-lead">A few glimpses of the life we share in and around our Laramie home.</p>
       </div>
       <div class="home-photo-grid">
@@ -158,28 +152,27 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-archives section" aria-labelledby="archives-heading">
     <div class="site-container">
       <div class="home-section-intro home-section-intro-wide">
-        <p class="eyebrow">Keep in touch</p>
-        <h2 class="section-heading" id="archives-heading">There is more to discover.</h2>
+        <h2 class="section-heading" id="archives-heading">More from First Baptist</h2>
       </div>
       <nav class="archive-links" aria-label="Explore more">
         <a class="archive-link" href="/sermons">
           <span>
-            <span class="archive-kicker">Sermons</span>
-            <span class="archive-title">Hear the teaching before you arrive.</span>
+            <span class="archive-title">Sermons</span>
+            <span class="archive-description">Hear the teaching before you arrive</span>
           </span>
           <span class="archive-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="archive-link" href="/events">
           <span>
-            <span class="archive-kicker">Events</span>
-            <span class="archive-title">Make room for community.</span>
+            <span class="archive-title">Events</span>
+            <span class="archive-description">Make room for community</span>
           </span>
           <span class="archive-arrow" aria-hidden="true">↗</span>
         </a>
         <a class="archive-link" href="/contact">
           <span>
-            <span class="archive-kicker">Questions</span>
-            <span class="archive-title">Contact the church.</span>
+            <span class="archive-title">Questions</span>
+            <span class="archive-description">Contact the church</span>
           </span>
           <span class="archive-arrow" aria-hidden="true">↗</span>
         </a>
@@ -190,13 +183,12 @@ const worshipService = settings.services.find((service) => service.label.toLower
   <section class="home-visit-cta section" aria-labelledby="visit-cta-heading">
     <div class="site-container home-visit-cta-inner">
       <div>
-        <p class="eyebrow">Plan a Sunday</p>
-        <h2 class="section-heading" id="visit-cta-heading">We’ll leave the light on.</h2>
+        <h2 class="section-heading" id="visit-cta-heading">We’ll leave the light on</h2>
       </div>
       <div class="home-visit-details">
         <p>{settings.address.street}<br />{settings.address.locality}, {settings.address.region} {settings.address.postalCode}</p>
         {worshipService && <p>{worshipService.label}: {worshipService.day} · {worshipService.time}</p>}
-        <a class="button button-on-dark" href="/visit">Plan Your Visit</a>
+        <a class="button button-on-dark" href="/visit">Plan your visit</a>
       </div>
     </div>
   </section>

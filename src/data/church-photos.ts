@@ -1,8 +1,8 @@
 import type { ImageMetadata } from "astro";
 
-import churchExterior from "../assets/church/church-exterior-wide.jpg";
-import churchExteriorCloser from "../assets/church/church-exterior.jpg";
-import churchExteriorClouds from "../assets/church/church-exterior-clouds.jpg";
+import churchExteriorEntrance from "../assets/church/church-exterior-entrance.jpg";
+import churchExteriorPanorama from "../assets/church/church-exterior-panorama.jpg";
+import churchExteriorSign from "../assets/church/church-exterior-sign.jpg";
 import commissioning from "../assets/church/commissioning.jpg";
 import communityGathering from "../assets/church/community-gathering.jpg";
 import fellowshipHall from "../assets/church/fellowship-hall.jpg";
@@ -12,6 +12,9 @@ import leadershipGroup from "../assets/church/leadership-group.jpg";
 import leadershipGroupWide from "../assets/church/leadership-group-wide.jpg";
 import peopleAtAltar from "../assets/church/people-at-the-altar.jpg";
 import peopleAtChristmas from "../assets/church/people-at-christmas.jpg";
+import groundsMap from "../assets/church/grounds-map.webp";
+import sanctuaryAltar from "../assets/church/sanctuary-altar.jpg";
+import stainedGlassOpenArms from "../assets/church/stained-glass-open-arms.jpg";
 import tableFellowship from "../assets/church/table-fellowship.jpg";
 
 export interface ChurchPhoto {
@@ -28,9 +31,24 @@ const photo = (source: ImageMetadata, label: string, alt: string): ChurchPhoto =
 
 export const churchPhotos = {
   hero: photo(
-    churchExterior,
+    churchExteriorSign,
     "Our building",
-    "First Baptist Church of Laramie beneath a wide Wyoming sky, with its brick building, trees, and cross-topped bell tower visible from the street.",
+    "The brick First Baptist Church building and its sign beneath a clear blue Wyoming sky, with tall evergreens and the cross-topped tower behind.",
+  ),
+  entrance: photo(
+    churchExteriorEntrance,
+    "The front steps",
+    "The front of First Baptist Church of Laramie, with yellow-edged steps leading up to the main doors beneath the church sign.",
+  ),
+  altar: photo(
+    sanctuaryAltar,
+    "The sanctuary",
+    "The sanctuary altar: a wooden cross against a tall wall of gold mosaic tile, above a communion table carved with the words This do in remembrance of me.",
+  ),
+  openArms: photo(
+    stainedGlassOpenArms,
+    "Stained glass",
+    "A stained-glass window of Jesus with his arms open in welcome, framed by painted columns beneath a red flower.",
   ),
   welcome: photo(
     communityGathering,
@@ -44,14 +62,14 @@ export const churchPhotos = {
   ),
   gallery: [
     photo(
-      churchExteriorClouds,
+      churchExteriorPanorama,
       "The church in Laramie",
-      "First Baptist Church of Laramie beneath dramatic clouds, with the church sign and bell tower visible.",
+      "A wide view of the First Baptist Church of Laramie building, its education wing and front steps under a sweeping blue sky.",
     ),
     photo(
-      churchExteriorCloser,
-      "A familiar place",
-      "The brick First Baptist Church building, sign, bell tower, and front garden viewed from the street.",
+      sanctuaryAltar,
+      "The communion table",
+      "The sanctuary communion table with candles, an open Bible and autumn flowers, carved with the words This do in remembrance of me.",
     ),
     photo(
       fellowshipHall,
@@ -96,3 +114,7 @@ export const churchPhotos = {
   ],
 } as const;
 
+export const groundsMapImage = {
+  source: groundsMap,
+  alt: "Aerial map of the church grounds. N 15th St runs along the west side and E Canby St curves through the parking lot to the south. The education wing faces the parking lot, the fellowship hall sits in the middle, the sanctuary is at the north end, and an arrow marks the accessible entrance between the sanctuary and the fellowship hall.",
+} as const;

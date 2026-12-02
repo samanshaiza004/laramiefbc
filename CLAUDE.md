@@ -1,0 +1,2 @@
+@AGENTS.md
+@docs/DESIGN_RULES.md

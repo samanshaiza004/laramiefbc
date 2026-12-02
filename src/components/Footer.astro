@@ -13,8 +13,7 @@ const contactEmailIsPlaceholder = settings.email.endsWith(".invalid");
 <footer class="site-footer">
   <div class="site-container footer-grid">
     <div>
-      <p class="eyebrow" style="color: var(--color-gold)">First Baptist Church</p>
-      <h2 class="footer-heading">A church in Laramie.</h2>
+      <h2 class="footer-heading">{settings.name}</h2>
       <p class="footer-copy reading-width">{settings.footerDescription}</p>
     </div>
 
@@ -33,7 +32,7 @@ const contactEmailIsPlaceholder = settings.email.endsWith(".invalid");
       <ul class="footer-list">
         {settings.phoneHref ? <li><a href={`tel:${settings.phoneHref}`}>{settings.phoneDisplay}</a></li> : <li>{settings.phoneDisplay}</li>}
         {contactEmailIsPlaceholder ? <li>{settings.email}</li> : <li><a href={`mailto:${settings.email}`}>{settings.email}</a></li>}
-        {navigation.filter((item) => item.href !== "/").slice(0, 5).map((item) => <li><a href={item.href}>{item.href === "/visit" ? "Plan Your Visit" : item.label}</a></li>)}
+        {navigation.filter((item) => item.href !== "/").slice(0, 5).map((item) => <li><a href={item.href}>{item.href === "/visit" ? "Plan your visit" : item.label}</a></li>)}
         {settings.socialLinks.map((socialLink) => (
           <li><a href={socialLink.url} target="_blank" rel="noopener noreferrer">Follow us on {socialLink.label}</a></li>
         ))}
@@ -41,6 +40,6 @@ const contactEmailIsPlaceholder = settings.email.endsWith(".invalid");
     </div>
   </div>
   <div class="site-container footer-bottom">
-    <p>© {new Date().getFullYear()} {settings.name}.</p>
+    <p>© {new Date().getFullYear()} {settings.name}</p>
   </div>
 </footer>

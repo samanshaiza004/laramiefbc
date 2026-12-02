@@ -47,7 +47,7 @@ export const localContent: CmsContent = {
       label: "Fellowship",
       day: "Sunday",
       time: "12:00–12:30 p.m.",
-      notes: "Light refreshments, conversation, and connection. Visitors welcome!",
+      notes: "Light refreshments, conversation, and connection. Visitors welcome.",
     },
     directionsUrl: "https://www.google.com/maps/search/?api=1&query=1517%20E.%20Canby%20St.%2C%20Laramie%2C%20WY%2082072",
     mapUrl: "https://www.google.com/maps/search/?api=1&query=1517%20E.%20Canby%20St.%2C%20Laramie%2C%20WY%2082072",
@@ -58,7 +58,7 @@ export const localContent: CmsContent = {
     description: "First Baptist Church is a local Christian church in Laramie, Wyoming, sharing the good news of Christ’s love — in both word and deed.",
   },
   visitPage: {
-    title: "Plan Your Visit",
+    title: "Plan your visit",
     description: "Find Sunday worship, Bible study, and the practical details for visiting First Baptist Church of Laramie.",
     recurringGatherings: [
       {
@@ -83,21 +83,21 @@ export const localContent: CmsContent = {
     mission: "Our mission is to share the good news of Christ’s love — in both word and deed.",
     history: [
       {
-        heading: "1870: Founding on the Frontier",
+        heading: "1870: Founding on the frontier",
         paragraphs: [
           "Laramie sprang up alongside the Union Pacific Railroad in 1868. In January 1870, a visiting Baptist superintendent organized local believers for worship, officially founding First Baptist Church.",
           "By May, construction began on the congregation’s first building at Fourth Street and Grand Avenue on land granted by the Union Pacific Railroad. The sanctuary was dedicated in the fall of 1870 under the leadership of Rev. D. J. Pierce. Together with his wife, Marietta, Rev. Pierce also established the Wyoming Institute, marking the beginning of higher education in Laramie.",
         ],
       },
       {
-        heading: "Resilience and Relocation",
+        heading: "Resilience and relocation",
         paragraphs: [
           "The original building served the community for over three decades until it was lost to a fire in 1904. Undeterred, the congregation rebuilt, and a new brick structure was completed in 1908 to continue the church’s downtown presence.",
           "As Laramie expanded throughout the 20th century, the congregation eventually transitioned to its current location at 1517 Canby Street, with the present facility being completed in the 1960s.",
         ],
       },
       {
-        heading: "Continuing the Mission",
+        heading: "Continuing the mission",
         paragraphs: [
           "For over 155 years, First Baptist Church has remained a constant presence in Laramie. Through relocations, fires, and generations of social change, we have remained committed to the simple mission of sharing Christ’s love in both word and deed.",
           "Today, under the leadership of Pastor Lummi Kaping, we continue to honor this heritage by prioritizing deep congregational fellowship and meaningful community connection. Our story is inseparable from the history of Laramie, and we remain dedicated to serving our city with the same faith and hope that shaped our very first days on the frontier.",
@@ -148,7 +148,7 @@ export const localContent: CmsContent = {
         ],
       },
       {
-        heading: "Christian Conduct",
+        heading: "Christian conduct",
         paragraphs: [
           "We believe God calls all people to live in obedience to Him, empowered by the Holy Spirit (Gal. 5:16–26; Rom. 12:1–2). Our actions cannot free us from sin, but through Jesus Christ we have been freed from sin’s power and invited into a new way of life. By confessing Jesus as Lord, we acknowledge that His ways are better than our own, and we seek to follow Him with faithfulness. Though we fall short daily, we trust the Holy Spirit to transform us and shape our character (1 Pet. 1:15–16; Mic. 6:8).",
           "As followers of Jesus, we strive to be wise and generous stewards of the money, resources, and possessions entrusted to us. We seek the flourishing of life, stand against all forms of abuse, and pursue holiness in our relationships and sexual expression. In all things, we aim to love our neighbors as we love God — living with compassion, integrity, and self-giving generosity. Such a life bears witness to the hope of the Gospel (Matt. 22:37–40; 1 John 1:5–2:2).",
@@ -162,13 +162,13 @@ export const localContent: CmsContent = {
       },
     ],
     values: [
-      { heading: "Only Worship Jesus", paragraphs: ["We direct our worship and allegiance to Jesus Christ alone, honoring the Triune God above all else."] },
-      { heading: "Biblical Truth", paragraphs: ["Scripture shapes what we believe and guides how we live. We seek to align our lives with the truth God has revealed."] },
+      { heading: "Only worship Jesus", paragraphs: ["We direct our worship and allegiance to Jesus Christ alone, honoring the Triune God above all else."] },
+      { heading: "Biblical truth", paragraphs: ["Scripture shapes what we believe and guides how we live. We seek to align our lives with the truth God has revealed."] },
       { heading: "Prayer", paragraphs: ["We depend on God in all things, engaging Him through prayer as an essential part of our life together."] },
       { heading: "Integrity", paragraphs: ["We strive to do what is right, even when it is difficult, choosing honesty, faithfulness, and moral courage."] },
       { heading: "Generosity", paragraphs: ["We practice generosity in every area of life — extending grace, love, time, and resources for the good of others."] },
-      { heading: "Love Our Neighbors", paragraphs: ["We love the people around us — those beside us, across the street, and throughout our community — because every person bears God’s image."] },
-      { heading: "Simple but Meaningful", paragraphs: ["We value simplicity that leads to depth, choosing realistic expectations and practices that help us focus on what truly matters."] },
+      { heading: "Love our neighbors", paragraphs: ["We love the people around us — those beside us, across the street, and throughout our community — because every person bears God’s image."] },
+      { heading: "Simple but meaningful", paragraphs: ["We value simplicity that leads to depth, choosing realistic expectations and practices that help us focus on what truly matters."] },
     ],
     denominationalAffiliation: {
       heading: "Our denominational affiliation",
@@ -234,9 +234,9 @@ export const localContent: CmsContent = {
     },
   },
   missionsPage: {
-    title: "Missions and Ministries",
+    title: "Missions and ministries",
     description: "Learn how First Baptist Church of Laramie serves neighbors, supports Camp Wyoba, participates in Baptist mission offerings, and celebrates women in ministry.",
-    heroHeading: "Loving our Neighbors through Mission and Ministries",
+    heroHeading: "Loving our neighbors through mission and ministries",
     introduction: "We share Christ’s love in both word and deed — in Laramie, across the region, and around the world. To learn more or find out how you might help, contact the church.",
     communitySections: [
       {
@@ -306,17 +306,17 @@ export const localContent: CmsContent = {
   },
   givingPage: {
     title: "Give",
-    description: "[SYNTHETIC FIXTURE — VERIFY BEFORE LAUNCH] Giving instructions will be confirmed before launch.",
+    description: "[Synthetic fixture — verify before launch] Giving instructions will be confirmed before launch.",
   },
   sermons: [
     {
       id: "local-sermon-preview",
-      title: "[SYNTHETIC FIXTURE] Sermon preview",
+      title: "[Synthetic fixture] Sermon preview",
       slug: "synthetic-sermon-preview",
-      speaker: { name: "[SPEAKER TO BE CONFIRMED]" },
+      speaker: { name: "[Speaker to be confirmed]" },
       date: "2026-01-18",
-      series: { title: "[SERIES TO BE CONFIRMED]", slug: "series-to-be-confirmed" },
-      description: "[SYNTHETIC FIXTURE — VERIFY BEFORE LAUNCH] Sermon title, speaker, date, description, and recording will be supplied by church leadership.",
+      series: { title: "[Series to be confirmed]", slug: "series-to-be-confirmed" },
+      description: "[Synthetic fixture — verify before launch] Sermon title, speaker, date, description, and recording will be supplied by church leadership.",
       featured: true,
     },
   ],
@@ -324,11 +324,11 @@ export const localContent: CmsContent = {
   events: [
     {
       id: "local-event-preview",
-      title: "[SYNTHETIC FIXTURE] Upcoming event preview",
+      title: "[Synthetic fixture] Upcoming event preview",
       slug: "synthetic-event-preview",
       start: "2026-12-31T18:00:00-07:00",
-      location: "[LOCATION TO BE CONFIRMED]",
-      description: "[SYNTHETIC FIXTURE — VERIFY BEFORE LAUNCH] Event details, date, time, and registration information will be supplied by church leadership.",
+      location: "[Location to be confirmed]",
+      description: "[Synthetic fixture — verify before launch] Event details, date, time, and registration information will be supplied by church leadership.",
     },
   ],
   ministries: [],
@@ -336,7 +336,7 @@ export const localContent: CmsContent = {
     {
       id: "local-lummi-kaping",
       name: "Lummi Kaping",
-      role: "Senior Pastor",
+      role: "Senior pastor",
       committeeMemberships: ["Ministry Council", "Strategic Planning Committee"],
     },
     {
@@ -350,58 +350,58 @@ export const localContent: CmsContent = {
     {
       id: "local-jackie-carter",
       name: "Jackie Carter",
-      role: "Church Life and Real Property Chairperson",
+      role: "Church Life and Real Property chairperson",
       committeeMemberships: ["Ministry Council"],
       photoKey: "jackieCarter",
     },
     {
       id: "local-phyllis-dunbar",
       name: "Phyllis Dunbar",
-      role: "Receiving Treasurer",
+      role: "Receiving treasurer",
       committeeMemberships: ["Ministry Council", "Strategic Planning Committee"],
       photoKey: "phyllisDunbar",
     },
     {
       id: "local-maggie-harrop",
       name: "Maggie Harrop",
-      role: "Church Clerk / Secretary for Ministry Council",
+      role: "Church clerk / secretary for Ministry Council",
       committeeMemberships: ["Ministry Council"],
     },
     {
       id: "local-dough-carr",
       name: "Dough Carr",
-      role: "Book Keeper",
+      role: "Bookkeeper",
       committeeMemberships: ["Ministry Council"],
     },
     {
       id: "local-yeseun",
       name: "Yeseun",
-      role: "Music / Pianist",
+      role: "Music / pianist",
       committeeMemberships: [],
     },
     {
       id: "local-jane-langdon",
       name: "Jane Langdon",
-      role: "Bible Study Leader",
+      role: "Bible Study leader",
       committeeMemberships: [],
       bio: "Jane leads the Sunday morning Bible Study and the weekly Women’s Bible Study.",
     },
     {
       id: "local-lori-gonzalez",
       name: "Lori Gonzalez",
-      role: "Ministry Council Member",
+      role: "Ministry Council member",
       committeeMemberships: ["Ministry Council"],
     },
     {
       id: "local-carol-carr",
       name: "Carol Carr",
-      role: "Strategic Planning Committee Member",
+      role: "Strategic Planning Committee member",
       committeeMemberships: ["Strategic Planning Committee"],
     },
     {
       id: "local-john-stoll",
       name: "John Stoll",
-      role: "Strategic Planning Committee Member",
+      role: "Strategic Planning Committee member",
       committeeMemberships: ["Strategic Planning Committee"],
     },
   ],

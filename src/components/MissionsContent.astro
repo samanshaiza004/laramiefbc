@@ -13,7 +13,6 @@ const { missionsPage, email } = Astro.props;
 
 <header class="missions-hero section">
   <div class="site-container missions-hero-inner">
-    <p class="eyebrow">Missions and ministries</p>
     <h1 class="display-heading">{missionsPage.heroHeading}</h1>
     <p class="missions-introduction">{missionsPage.introduction}</p>
     <a class="button" href={`mailto:${email}`}>Ask how you can help</a>
@@ -23,7 +22,6 @@ const { missionsPage, email } = Astro.props;
 <section class="missions-community section" aria-labelledby="missions-community-heading">
   <div class="site-container">
     <header class="missions-section-heading">
-      <p class="eyebrow">Here in Laramie</p>
       <h2 class="section-heading" id="missions-community-heading">Laramie community</h2>
     </header>
     <div class="missions-article-list">
@@ -47,7 +45,6 @@ const { missionsPage, email } = Astro.props;
 <section class="missions-camp section" aria-labelledby="missions-camp-heading">
   <div class="site-container">
     <header class="missions-section-heading">
-      <p class="eyebrow">Up on Casper Mountain</p>
       <h2 class="section-heading" id="missions-camp-heading">Camp Wyoba</h2>
     </header>
     <div class="missions-article-list">
@@ -72,7 +69,6 @@ const { missionsPage, email } = Astro.props;
 <section class="missions-offerings section" aria-labelledby="missions-offerings-heading">
   <div class="site-container">
     <header class="missions-section-heading">
-      <p class="eyebrow">Across the ABCUSA</p>
       <h2 class="section-heading" id="missions-offerings-heading">American Baptist special offerings</h2>
       <p class="missions-introduction">{missionsPage.offeringsIntroduction}</p>
     </header>
@@ -91,7 +87,6 @@ const { missionsPage, email } = Astro.props;
 <section class="missions-women section" aria-labelledby="missions-women-heading">
   <div class="site-container">
     <header class="missions-section-heading missions-women-heading">
-      <p class="eyebrow">Called and gifted</p>
       <h2 class="section-heading" id="missions-women-heading">Women in ministry</h2>
       <p class="missions-introduction">{missionsPage.womenInMinistryIntroduction}</p>
     </header>
@@ -127,9 +122,8 @@ const { missionsPage, email } = Astro.props;
 <section class="missions-contact section" aria-labelledby="missions-contact-heading">
   <div class="site-container missions-contact-inner">
     <div>
-      <p class="eyebrow">Find a way to take part</p>
-      <h2 class="section-heading" id="missions-contact-heading">There’s room to help.</h2>
+      <h2 class="section-heading" id="missions-contact-heading">There’s room to help</h2>
     </div>
-    <a class="button button-on-dark" href={`mailto:${email}`}>Contact the Church</a>
+    <a class="button button-on-dark" href={`mailto:${email}`}>Contact the church</a>
   </div>
 </section>
